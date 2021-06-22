@@ -133,7 +133,6 @@ finishing procedure is just like a release:
 
 
 ________________________________________________________________
-________________________________________________________________
 ## **Summary of main principles**
 
 There are two long-lived R2DT branches: `origin/master`, and `origin/develop`. All other branches

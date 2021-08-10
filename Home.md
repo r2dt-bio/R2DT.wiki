@@ -78,8 +78,7 @@ be R2DT 1.2. We first make a new release from R2DT's `develop` branch:
    $ cd r2dt
    $ git checkout develop # only necessary if you're not already on develop
    $ git checkout -b release-1.2 develop
-     # change version numbers to 1.2; also dates, copyrights:
-     # (TODO: fill in list of files here that have dates and version numbers)
+     # change version number and dates in Readme.md and utils/shared.py
    $ git commit -a -m "Version number bumped to 1.2"
      # do and commit any other work needed to test/stabilize R2DT release.
 ```

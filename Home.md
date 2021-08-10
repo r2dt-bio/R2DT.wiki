@@ -88,15 +88,15 @@ Then merge the release branch as follows:
 ```bash 
    $ git checkout master
    $ git merge --no-ff -m "Merges release-1.2 branch into master" release-1.2 
-   $ git tag -a -m "Tags r2dt 1.2 release" r2dt-1.2
-   $ git push origin r2dt-1.2
-      # Now merge release branch back to develop...
+   # Now merge release branch back to develop...
    $ git checkout develop
    $ git merge --no-ff -m "Merges release-1.2 branch into develop" release-1.2 
    $ git push
    $ git branch -d release-1.2
    $ git push origin --delete release-1.2
 ```
+
+Create a release using GitHub web interface that allows to include release notes.
 
 ________________________________________________________________
 ## **Fixing bugs: "hotfix" branches**
